@@ -25,3 +25,6 @@ React
 CSS3 
 
 JavaScript 
+
+
+https://github.com/ReF1red/random_quotes_react/tree/main
